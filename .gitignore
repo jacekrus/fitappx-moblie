@@ -1,0 +1,26 @@
+node_modules/
+.tools/
+.expo/
+dist/
+coverage/
+.env*
+!.env.example
+android/
+ios/
+*.log
+*.tsbuildinfo
+*.jks
+*.p8
+*.p12
+.DS_Store
+
+google-services.json
+GoogleService-Info.plist
+*firebase-adminsdk*.json
+
+# Local secrets and signing material
+*serviceAccountKey*.json
+service-account*.json
+*.keystore
+*.pem
+*.key
