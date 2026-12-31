@@ -11,11 +11,11 @@
 
 1. Upewnij się, że masz emulator z usługami Google Play. Do testów Google zaloguj konto testowe na urządzeniu.
 2. W **Project settings → General → Your apps → Add app → Android** wpisz domyślny pakiet `com.jacekrus.fitappx`. Jeśli korzystasz z aplikacji już zarejestrowanej pod inną nazwą pakietu, w pliku `mobile/.env` ustaw `ANDROID_PACKAGE` zgodnie z wartością `package_name` w google-services.json. Nazwa wyświetlana może pozostać bez zmian. Nie edytuj pobranego pliku JSON.
-3. W ustawieniach aplikacji dodaj odciski certyfikatu debug. Odczytaj rzeczywiste wartości z debug.keystore tego projektu; poniżej znajdują się symbole zastępcze.
+3. Pobierz pierwszy plik `google-services.json` do katalogu `mobile`. W tym katalogu po instalacji zależności wykonaj poniższe polecenia. W ustawieniach aplikacji Android dodaj osobno oba odciski certyfikatu debug.
 
-```text
-SHA-1    <actual debug fingerprint>
-SHA-256  <actual debug fingerprint>
+```powershell
+.\scripts\android-dev.ps1 -PrebuildOnly
+keytool -list -v -keystore android/app/debug.keystore -alias androiddebugkey -storepass android
 ```
 
 Po wygenerowaniu własnego katalogu android porównaj je z wynikiem `keytool -list -v -keystore android/app/debug.keystore -alias androiddebugkey -storepass android`. Przy innym kluczu użyj jego odcisków. W produkcji skonfiguruj osobne odciski dla rzeczywistego klucza podpisującego, w tym Google Play App Signing. Nie publikuj kompilacji debug.
