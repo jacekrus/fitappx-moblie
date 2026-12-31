@@ -1,4 +1,4 @@
-appId: com.jacekrus.fitappx
+appId: com.fitappx
 ---
 - launchApp
 - runFlow:

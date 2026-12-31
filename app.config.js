@@ -7,7 +7,7 @@ const dev = (process.env.APP_VARIANT || local.APP_VARIANT) === 'development'
 const android = fs.existsSync('./google-services.json')
 const ios = fs.existsSync('./GoogleService-Info.plist')
 const firebase = android || ios
-const packageName = process.env.ANDROID_PACKAGE || local.ANDROID_PACKAGE || 'com.jacekrus.fitappx'
+const packageName = process.env.ANDROID_PACKAGE || local.ANDROID_PACKAGE || 'com.fitappx'
 const client = android
   ? JSON.parse(
       fs.readFileSync('./google-services.json', 'utf8').replace(/^\uFEFF/, ''),
@@ -32,7 +32,7 @@ module.exports = {
   version: '1.0.0',
   userInterfaceStyle: 'automatic',
   ios: {
-    bundleIdentifier: 'com.jacekrus.fitappx',
+    bundleIdentifier: 'com.fitappx',
     ...(ios ? { googleServicesFile: './GoogleService-Info.plist' } : {}),
     infoPlist: dev ? { NSAppTransportSecurity: { NSAllowsLocalNetworking: true } } : {},
   },

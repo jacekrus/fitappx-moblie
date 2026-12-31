@@ -6,7 +6,7 @@ Szablon dla Androida i iOS. Firebase Authentication obsługuje Google oraz e-mai
 
 1. Przygotuj Node 24.12+, JDK 25 do backendu, JDK 17 lub 21 do Androida, Docker Desktop i emulator z Google Play. Po pobraniu projektu uruchom `npm ci`. Skrypty PowerShell preferują lokalny Node z .tools, jeśli istnieje.
    Skrypt Androida szuka JDK 17 lub 21 w ANDROID_JAVA_HOME, JAVA_HOME, PATH oraz Android Studio. Jeśli w wybranym JDK brakuje cacerts, Gradle korzysta z magazynu certyfikatów JDK z PATH.
-2. Przejdź przez [konfigurację Firebase](docs/development/firebase.md). Domyślny pakiet to com.jacekrus.fitappx. Ustaw ANDROID_PACKAGE w .env zgodnie z package_name z google-services.json. Dopasuj też appId Maestro.
+2. Przejdź przez [konfigurację Firebase](docs/development/firebase.md). Domyślny pakiet to com.fitappx. Ustaw ANDROID_PACKAGE w .env zgodnie z package_name z google-services.json. Dopasuj też appId Maestro.
 3. Uruchom w katalogu backendu `backend` skrypt `.\scripts\dev-start.ps1`. Pierwszy start zastosuje migrację V3. Przed aktualizacją zrób kopię wartościowych danych i przeczytaj docs/modules/auth.md w backendzie. Sprawdź [health](http://127.0.0.1:8080/actuator/health).
 4. W osobnym terminalu w katalogu mobile uruchom `.\scripts\android-dev.ps1`. Po zmianie plików Firebase lub konfiguracji natywnej powtórz ten krok. Gdy klient jest już zainstalowany, do uruchomienia samego Metro wystarczy `.\scripts\dev-start.ps1` i klawisz **a**.
 5. Wybierz **New here? Create an account**, potwierdź adres linkiem z wiadomości, wróć do aplikacji i wybierz **I verified my email**. Sprawdź ekran powitania, wylogowanie i ponowne logowanie. Google można połączyć po zalogowaniu kontem z tym samym adresem.
@@ -28,7 +28,7 @@ Android Emulator używa 10.0.2.2:8080, symulator iOS 127.0.0.1:8080. Dla fizyczn
 | `npm run verify` | TypeScript, ESLint, Jest, słowniki, Prettier |
 | `npm run format` | formatowanie aplikacji i skryptów |
 | `npx expo export --platform android --platform ios` | pakiety JS i zasoby |
-| `maestro test -e TEST_EMAIL=... -e TEST_PASSWORD=... .maestro/login.yaml` | zweryfikowane konto Firebase, zainstalowana aplikacja debug com.jacekrus.fitappx, uruchomione Metro i API |
+| `maestro test -e TEST_EMAIL=... -e TEST_PASSWORD=... .maestro/login.yaml` | zweryfikowane konto Firebase, zainstalowana aplikacja debug com.fitappx, uruchomione Metro i API |
 
 ## Rozwój
 
