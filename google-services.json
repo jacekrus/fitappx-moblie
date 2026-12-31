@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "243698356531",
+    "project_id": "fitappx",
+    "storage_bucket": "fitappx.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243698356531:android:d4e7646f652cd6fae4ae46",
+        "android_client_info": {
+          "package_name": "com.fitappx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "243698356531-7s86o9227f0pbk8pdfo52cvvolpjf8d0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fitappx",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "243698356531-qomq53n8jaseil3hnk9idf5f3f6c5itf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyxKUC5cjeOnwiqJtVvSumBHCBLiu5O_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "243698356531-qomq53n8jaseil3hnk9idf5f3f6c5itf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
